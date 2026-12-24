@@ -1,0 +1,66 @@
+[
+  {
+    "id": "dohwa",
+    "name": "도화살"
+  },
+  {
+    "id": "yeokma",
+    "name": "역마살"
+  },
+  {
+    "id": "ilgan",
+    "name": "일간"
+  },
+  {
+    "id": "hwagae",
+    "name": "화개살"
+  },
+  {
+    "id": "cheoneul",
+    "name": "천을귀인"
+  },
+  {
+    "id": "samjae",
+    "name": "삼재"
+  },
+  {
+    "id": "hongyeom",
+    "name": "홍염살"
+  },
+  {
+    "id": "daeun",
+    "name": "대운"
+  },
+  {
+    "id": "baekho",
+    "name": "백호살"
+  },
+  {
+    "id": "sajupalja",
+    "name": "사주팔자"
+  },
+  {
+    "id": "wonjin",
+    "name": "원진살"
+  },
+  {
+    "id": "ohaeng",
+    "name": "오행"
+  },
+  {
+    "id": "goegang",
+    "name": "괴강살"
+  },
+  {
+    "id": "ipchun",
+    "name": "입춘"
+  },
+  {
+    "id": "yangin",
+    "name": "양인살"
+  },
+  {
+    "id": "gunghap",
+    "name": "궁합"
+  }
+]

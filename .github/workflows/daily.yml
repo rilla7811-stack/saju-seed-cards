@@ -1,0 +1,32 @@
+name: daily card
+on:
+  schedule:
+    # 한국 시간 오전 7시 2분. 뒤의 둘은 늦거나 건너뛸 때를 위한 예비이고, 이미 올렸으면 아무것도 하지 않는다.
+    - cron: '2 22 * * *'
+    - cron: '37 22 * * *'
+    - cron: '17 23 * * *'
+  workflow_dispatch: # 손으로 실행하면 게시 직전까지만 시험한다.
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: daily-card
+  cancel-in-progress: false
+jobs:
+  card:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: |
+          git config user.name saju-seed
+          git config user.email 368879943+rilla7811-stack@users.noreply.github.com
+      - run: node post.js ${{ github.event_name == 'schedule' && '--post' || '--rehearse' }}
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
