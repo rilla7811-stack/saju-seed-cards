@@ -23,5 +23,11 @@
     "termId": "ilgan",
     "status": "failed",
     "reason": "올린 이미지를 공개 주소에서 확인하지 못했어요."
+  },
+  {
+    "date": "2026-12-26",
+    "termId": "ilgan",
+    "status": "publishing",
+    "containerId": "17997723122881423"
   }
 ]
