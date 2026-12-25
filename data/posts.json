@@ -27,7 +27,8 @@
   {
     "date": "2026-12-26",
     "termId": "ilgan",
-    "status": "publishing",
-    "containerId": "17997723122881423"
+    "status": "published",
+    "containerId": "17997723122881423",
+    "mediaId": "17972061684227936"
   }
 ]
