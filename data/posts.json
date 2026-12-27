@@ -45,7 +45,8 @@
   {
     "date": "2026-12-28",
     "termId": "cheoneul",
-    "status": "publishing",
-    "containerId": "17998283834881423"
+    "status": "published",
+    "containerId": "17998283834881423",
+    "mediaId": "17931358605200450"
   }
 ]
