@@ -54,7 +54,8 @@
   {
     "date": "2026-12-29",
     "termId": "samjae",
-    "status": "publishing",
-    "containerId": "17998573040881423"
+    "status": "published",
+    "containerId": "17998573040881423",
+    "mediaId": "18148193536611809"
   }
 ]
