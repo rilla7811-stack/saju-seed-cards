@@ -63,7 +63,8 @@
   {
     "date": "2026-12-30",
     "termId": "hongyeom",
-    "status": "publishing",
-    "containerId": "17998854992881423"
+    "status": "published",
+    "containerId": "17998854992881423",
+    "mediaId": "17946146199404402"
   }
 ]
