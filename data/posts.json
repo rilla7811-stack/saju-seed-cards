@@ -72,7 +72,8 @@
   {
     "date": "2026-12-31",
     "termId": "daeun",
-    "status": "publishing",
-    "containerId": "17999133005881423"
+    "status": "published",
+    "containerId": "17999133005881423",
+    "mediaId": "17931169881202663"
   }
 ]
