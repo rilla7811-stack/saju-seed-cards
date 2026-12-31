@@ -81,7 +81,8 @@
   {
     "date": "2027-01-01",
     "termId": "baekho",
-    "status": "publishing",
-    "containerId": "17999454227881423"
+    "status": "published",
+    "containerId": "17999454227881423",
+    "mediaId": "17877503214662598"
   }
 ]
